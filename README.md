@@ -20,8 +20,8 @@
 
 | 版本 | 适合的用法 | 下载 |
 | --- | --- | --- |
-| **V96 轻量版** | 推荐先试这版。进校后边走边加载，适合日常探索、触屏操作和拍照。远景植被、贴图和实时光影有所简化 | **[下载轻量版 ZIP · 132.5 MB](https://github.com/YunkaiYM/toyosato-walk/releases/download/walk-v96-v95/Toyosato_Walk_Lite_V96.zip)** |
-| **V95 正式版（高质量）** | 想近看老木地板、玻璃反射和纪念馆陈列时选这版。建议用独立显卡，首次加载和进入展厅可能需要多等一会儿 | **[下载高质量版 ZIP · 403.1 MB](https://github.com/YunkaiYM/toyosato-walk/releases/download/walk-v96-v95/Toyosato_Walk_V95.zip)** |
+| **V96 轻量版** | 推荐先试这版。进校后边走边加载，适合日常探索、触屏操作和拍照。远景植被、贴图和实时光影有所简化 | **[下载轻量版 ZIP · 132.8 MB](https://github.com/YunkaiYM/toyosato-walk/releases/download/walk-v96-v95/Toyosato_Walk_Lite_V96.zip)** |
+| **V95 正式版（高质量）** | 想近看老木地板、玻璃反射和纪念馆陈列时选这版。建议用独立显卡，首次加载和进入展厅可能需要多等一会儿 | **[下载高质量版 ZIP · 403.4 MB](https://github.com/YunkaiYM/toyosato-walk/releases/download/walk-v96-v95/Toyosato_Walk_V95.zip)** |
 
 两版都能在全校自由步行，共有 284 个可选地点，支持四季、天气和昼夜变化。版本号代表制作顺序。想单独下载一版，请使用上表链接。[发布页](https://github.com/YunkaiYM/toyosato-walk/releases/tag/walk-v96-v95)还提供文件校验值。
 
@@ -50,6 +50,8 @@
 通过 **Code → Download ZIP** 下载的是两版合在一起的仓库。解压后，根目录的 [index.html](index.html) 是轻量版，[Full/index.html](Full/index.html) 是高质量版。自行部署时，保留所选入口及其同目录的 `Assets93` 即可。GitHub 文件预览仅显示网页源码。
 
 ## 资料说明
+
+三楼「茶桌与过道」的粉色茶杯补上了猫脸、爪印和把手条纹。杯身纹样另对照维基萌 2025 年 10 月的近照重绘。丰乡站增加了图案站名牌和四幅画，牌面取自补充照片，位置、尺寸为简化复原。
 
 校园重建以作者实拍为基础，制作中使用了 AI 辅助。展柜、楼梯和乐器等采用三维建模，部分柜内小件和黑板画通过实拍纹理与分层贴图呈现。受遮挡的细节、周边街区和其他季节的景色根据资料推定，列车按演示班次运行。
 
